@@ -115,7 +115,7 @@ I am a dedicated **Cyber Security & Systems Engineering student** with a strong 
 | Certification / Achievement | Issuer | Date | Credential ID / Score |
 | :--- | :--- | :---: | :--- |
 | **Junior SOC Analyst** | CyberExam | Aug 2026 | `CE-2026-481255` |
-| **Security Awareness for Everyone** | CyberExam | Aug 2026 | `CE-2026-174358` • **98% (54/55)** |
+| **Security Awareness for Everyone** | CyberExam | Aug 2026 | `CE-2026-174358` |
 | **24-Hour Cybersecurity Hackathon** | Div Academy | Aug 2026 | Participation Certificate |
 | **Network Defense** | Cisco Networking Academy | May 2026 | `446648a7-15eb-46e6-97ce-f10b1e7bf82e` |
 | **Introduction to Cybersecurity** | Cisco Networking Academy | May 2026 | `a5aa238f-199f-4126-bd87-788b10920cb5` |
