@@ -122,19 +122,6 @@ I am a dedicated **Cyber Security & Systems Engineering student** with a strong 
 
 ---
 
-### 📊 GitHub Activity & Telemetry
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=UmidGuluzada&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=22d3ee&icon_color=10b981&text_color=e2e8f0" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=UmidGuluzada&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=e2e8f0" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=UmidGuluzada&bg_color=0d1117&color=22d3ee&line=10b981&point=ffffff&area=true&hide_border=true" width="100%" />
-</div>
-
----
-
 ### 📫 Let's Connect
 
 I am always eager to engage with the security community, share knowledge, and discuss future collaborations.
